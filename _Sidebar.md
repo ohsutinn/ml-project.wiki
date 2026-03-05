@@ -2,6 +2,9 @@
 
 <h1> 📌 기술적 의사결정 </h1>
 <ul>
+  <li><a href="https://github.com/ohsutinn/ml-project/wiki/%EC%98%A4%EB%B8%8C%EC%A0%9D%ED%8A%B8-%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80-%EC%84%A0%ED%83%9D">오브젝트 스토리지 선택</a></li>
+</ul>
+<ul>
   <li><a href="https://github.com/ohsutinn/ml-project/wiki/%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EC%98%A4%EC%BC%80%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EC%84%A0%ED%83%9D">워크플로우 오케스트레이션 선택</a></li>
 </ul>
 <ul>
