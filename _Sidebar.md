@@ -14,6 +14,9 @@
 
 <h1> 📌 트러블슈팅 </h1>
 <ul>
+  <li><a href="https://github.com/ohsutinn/ml-project/wiki/Mac-M2-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-TFDV-%EC%84%A4%EC%B9%98-%EC%8B%A4%ED%96%89-%EC%8B%A4%ED%8C%A8-%E2%86%92-x86_64-%EC%A0%84%EC%9A%A9-%EB%85%B8%EB%93%9C%EB%A1%9C-%EB%B6%84%EB%A6%AC">Mac M2 환경에서 TFDV 설치 실행 실패 → x86_64 전용 노드로 분리</a></li>
+</ul>
+<ul>
   <li><a href="https://github.com/ohsutinn/ml-project/wiki/CoreDNS-%EC%97%85%EC%8A%A4%ED%8A%B8%EB%A6%BC-DNS-%EC%98%A4%EB%A5%98%EB%A1%9C-%EC%9D%B8%ED%95%9C-Pod-DNS-%EC%9E%A5%EC%95%A0-%ED%95%B4%EA%B2%B0">CoreDNS 업스트림 DNS 오류로 인한 Pod DNS 장애 해결</a></li>
 </ul>
 <ul>
