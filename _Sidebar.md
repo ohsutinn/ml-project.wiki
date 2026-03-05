@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/7-final-project/.github/wiki"> 🏠 Home </a></h1>
+<h1><a href="https://github.com/ohsutinn/ml-project.wiki.git"> 🏠 Home </a></h1>
 
 <h1> 📌 기술적 의사결정 </h1>
 <ul>
